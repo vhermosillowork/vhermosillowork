@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Victor Hermosillo 👋
 
-<!--
-**vhermosillowork/vhermosillowork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Developer with 9+ years of experience building modern, scalable web applications.
 
-Here are some ideas to get you started:
+## Tech Stack
+- JavaScript
+- TypeScript
+- React
+- Vite
+- Ember.js
+- Lit
+- HTML5
+- CSS3
+- Node.js
+- REST APIs
+- GitHub Actions
+- Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Enjoy
+- Building reusable Web Components
+- Frontend architecture
+- Performance optimization
+- Accessibility (WCAG)
+- Modern JavaScript
+
+📍 Arlington, TX
